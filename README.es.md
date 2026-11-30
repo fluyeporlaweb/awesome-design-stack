@@ -36,7 +36,7 @@ Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo c
 - [🎞️ Animación y movimiento](#animación-y-movimiento) (21)
 - [🧪 Generadores de CSS y fondos](#generadores-de-css-y-fondos) (28)
 - [✏️ Herramientas de diseño y prototipado](#herramientas-de-diseño-y-prototipado) (17)
-- [🪄 Herramientas de diseño con IA](#herramientas-de-diseño-con-ia) (17)
+- [🪄 Herramientas de diseño con IA](#herramientas-de-diseño-con-ia) (18)
 - [📧 Diseño de email y herramientas](#diseño-de-email-y-herramientas) (6)
 - [📚 Aprendizaje, UX y accesibilidad](#aprendizaje-ux-y-accesibilidad) (33)
 - [🧰 Utilidades](#utilidades) (20)
@@ -493,6 +493,7 @@ Genera interfaces, wireframes y arte de marca, y luego remátalo a mano.
 - [UX Pilot](https://www.uxpilot.ai) - Asistente de IA para wireframes y conceptos de interfaz que ayuda a explorar pantallas al inicio del proceso de diseño (`Freemium`).
 - [Visily](https://www.visily.ai) - Herramienta de wireframes con plantillas y asistencia de IA para dibujar pantallas de producto sin formación en diseño (`Freemium`).
 - [Locofy](https://www.locofy.ai) - Convertidor que transforma diseños de Figma en componentes React o HTML para agilizar la implementación front-end (`Freemium`).
+- [Kite](https://kite.new) - Lienzo de diseño donde agentes de IA (Claude, ChatGPT, Cursor, Codex) dibujan frames, textos y componentes editables a través de un servidor MCP alojado, en el mismo archivo que edita tu equipo (`Freemium`).
 
 ## 📧 Diseño de email y herramientas
 
