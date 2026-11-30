@@ -37,7 +37,7 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 - [🎞️ Animation and motion](#animation-and-motion) (21)
 - [🧪 CSS generators and backgrounds](#css-generators-and-backgrounds) (28)
 - [✏️ Prototyping and design tools](#prototyping-and-design-tools) (17)
-- [🪄 AI design tools](#ai-design-tools) (17)
+- [🪄 AI design tools](#ai-design-tools) (18)
 - [📧 Email design and tooling](#email-design-and-tooling) (6)
 - [📚 Learning, UX and accessibility](#learning-ux-and-accessibility) (33)
 - [🧰 Utilities](#utilities) (20)
@@ -494,6 +494,7 @@ Generate interfaces, wireframes and brand art, then fix them by hand.
 - [UX Pilot](https://www.uxpilot.ai) - AI assistant for wireframes and UI concepts that helps explore screens early in the design process (`Freemium`).
 - [Visily](https://www.visily.ai) - Wireframing tool with templates and AI assistance for sketching product screens without design training (`Freemium`).
 - [Locofy](https://www.locofy.ai) - Converter that turns Figma designs into React or HTML components to speed up front-end implementation (`Freemium`).
+- [Kite](https://kite.new) - Design canvas where AI agents (Claude, ChatGPT, Cursor, Codex) draw editable frames, text and components through a hosted MCP server, in the same file your team edits (`Freemium`).
 
 ## 📧 Email design and tooling
 
