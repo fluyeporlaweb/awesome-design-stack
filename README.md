@@ -88,6 +88,7 @@ Real websites to steal structure from (never pixels, always patterns).
 - [Scrnshts](https://www.scrnshts.club) - Gallery of website screenshots that makes it quick to scan layouts, colors and typography across many sites (`Free`).
 - [Maxibestof](https://maxibestof.one) - Reference site collecting landing pages and interfaces, with quick previews for visual research (`Free`).
 - [Landings.dev](https://landings.dev) - Landing page examples grouped by pattern, useful for checking structure and calls to action before designing (`Free`).
+- [Refto](https://refto.one/explore) - Curated web and visual design inspiration gallery paired with a local-first macOS reference library app.
 
 ## 🖥️ Galleries by screen type
 
