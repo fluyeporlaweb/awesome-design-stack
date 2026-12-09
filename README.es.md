@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" alt="awesome-design-stack banner" width="100%">
 </div>
 
-<h1 align="center">awesome-design-stack</h1>
+<h1 align="center">Awesome Design Stack: recursos de diseño web, inspiración de landings y sistemas de diseño</h1>
 
 <p align="center"><a href="README.md">English</a> &#183; <strong>Español</strong></p>
 
@@ -584,6 +584,12 @@ Un archivo DESIGN.md le da al agente los tokens, las reglas y el estilo de refer
 
 ### ¿Qué bibliotecas de iconos gratuitas funcionan con React y Tailwind?
 [Lucide](https://lucide.dev) y [Heroicons](https://heroicons.com) incluyen componentes React y encajan de forma natural en proyectos Tailwind. En [Iconos](#-iconos) también están [Tabler Icons](https://tabler.io/icons), [Iconoir](https://iconoir.com) y [React Icons](https://react-icons.github.io/react-icons/), entre otras.
+
+### ¿Cuáles son los mejores recursos gratuitos de diseño web para landings?
+Empieza por las galerías de inspiración (Land-book, Lapa Ninja), añade un sistema de diseño de Sistemas de diseño y guías y elige componentes de Componentes y bibliotecas de UI. La mayoría de las entradas son gratis o tienen plan gratuito, marcadas como `Free` o `Freemium`.
+
+### ¿Qué herramientas de diseño con IA puedo usar con Claude, Cursor u otros agentes de código?
+Mira Herramientas de diseño con IA para los generadores y Skills de agentes para diseño para los ficheros `DESIGN.md` y las skills que hacen que un agente de código siga un sistema de diseño en vez de producir diseños genéricos.
 
 ### ¿La lista es gratuita y cómo se comprueban los enlaces?
 Sí: la lista es CC0 y se puede usar gratis. El workflow de link-check vuelve a comprobar los enlaces cada semana, y las correcciones o nuevas entradas se envían a través de [CONTRIBUTING.md](CONTRIBUTING.md) o de un PR.

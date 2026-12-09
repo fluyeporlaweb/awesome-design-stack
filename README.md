@@ -4,7 +4,7 @@
   <img src="assets/banner.svg" alt="awesome-design-stack banner" width="100%">
 </div>
 
-<h1 align="center">awesome-design-stack</h1>
+<h1 align="center">Awesome Design Stack: web design resources, landing page inspiration and design systems</h1>
 
 <p align="center"><strong>English</strong> &#183; <a href="README.es.md">Español</a></p>
 
@@ -585,6 +585,12 @@ A DESIGN.md file gives a coding agent the tokens, rules and reference style of a
 
 ### Which free icon libraries work with React and Tailwind?
 [Lucide](https://lucide.dev) and [Heroicons](https://heroicons.com) both ship React components and fit Tailwind projects naturally. The [Icons](#-icons) section also includes [Tabler Icons](https://tabler.io/icons), [Iconoir](https://iconoir.com) and [React Icons](https://react-icons.github.io/react-icons/) among others.
+
+### What are the best free web design resources for landing pages?
+Start with the inspiration galleries (Land-book, Lapa Ninja), add a design system from Design systems and guidelines, and pick components from UI components and libraries. Most entries are free or have a free tier, marked `Free` or `Freemium`.
+
+### Which AI design tools can I use with Claude, Cursor or other coding agents?
+Look at AI design tools for generators and at Agent skills for design for `DESIGN.md` files and skills that make a coding agent follow a design system instead of producing generic layouts.
 
 ### Is the list free and how are links checked?
 Yes: the list is CC0 and free to use. Links are re-checked weekly by the link-check workflow, and fixes or new entries are welcome through [CONTRIBUTING.md](CONTRIBUTING.md) or a PR.
