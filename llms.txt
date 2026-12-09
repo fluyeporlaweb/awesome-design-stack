@@ -48,6 +48,20 @@ Lucide and Heroicons ship React components and fit Tailwind projects naturally. 
 ### Is the list free and how are links checked?
 Yes, the list is CC0 and free to use. Links are re-checked weekly by the link-check workflow, and fixes or new entries are welcome through CONTRIBUTING.md or a PR.
 
+### What are the best free web design resources for landing pages?
+Start with the inspiration galleries (Land-book, Lapa Ninja), add a design system from Design systems and guidelines, and pick components from UI components and libraries. Most entries are free or have a free tier.
+
+### Which AI design tools can I use with Claude, Cursor or other coding agents?
+AI design tools lists generators; Agent skills for design lists DESIGN.md files and skills that make a coding agent follow a design system.
+
+## Featured resources
+
+- Land-book: https://land-book.com
+- Lapa Ninja: https://www.lapa.ninja
+- awesome-design-md: https://github.com/VoltAgent/awesome-design-md
+- Material 3: https://m3.material.io
+- Lucide: https://lucide.dev
+
 ## Videos
 
 Short reviews of unusual websites, GitHub repos and web apps: https://fluyeporlaweb.com?src=github
