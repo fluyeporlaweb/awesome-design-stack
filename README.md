@@ -267,6 +267,7 @@ Palettes, generators and contrast tools that keep the result accessible.
 - [UI Colors](https://uicolors.app) - Generate a full set of Tailwind color shades from a single hex.
 - [Colorbox](https://colorbox.io) - Lyft's tool to build accessible color scales from one base color.
 - [Accessible Palette](https://accessiblepalette.com) - Generate UI color palettes with even perceptual lightness, by Rauno Freiberg.
+- [Pik](https://actnow.dev/pik) - Native macOS color picker, screen magnifier, and pixel ruler with one-click OKLCH/HEX copy and a floating Color Dock.
 - [Leonardo](https://leonardocolor.io) - Generate colors by desired contrast ratio; made by Adobe for adaptive themes.
 - [WhoCanUse](https://www.whocanuse.com) - Check a color pair against simulated vision deficiencies and real displays.
 - [Contrast Ratio](https://www.siegemedia.com/contrast-ratio) - Lea Verou's one-input contrast checker; instant and honest.
