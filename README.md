@@ -283,6 +283,7 @@ Palettes, generators and contrast tools that keep the result accessible.
 - [hue.tools](https://hue.tools) - Small color utilities for adjusting hue and generating palettes during early design exploration (`Free`).
 - [MyColor.space](https://mycolor.space) - Palette generator that turns one color into schemes you can test quickly in interface mockups (`Free`).
 - [Accessible Colors](https://accessible-colors.com) - Palette checker that tests color combinations against contrast guidelines before you ship them (`Free`).
+- [Play Color by Number](https://playcolorbynumber.com/photo-to-color-by-number) - Client-side OKLab perceptual color quantizer and vector SVG color-by-number studio with zero server uploads (`Free`).
 
 ## ✍️ Typography
 
