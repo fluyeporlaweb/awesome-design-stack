@@ -31,7 +31,7 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 - [🤖 Agent skills for design](#-agent-skills-for-design) (19)
 - [🧱 UI components and libraries](#-ui-components-and-libraries) (45)
 - [📄 Templates and UI kits](#-templates-and-ui-kits) (16)
-- [🌈 Color](#-color) (24)
+- [🌈 Color](#-color) (25)
 - [✍️ Typography](#️-typography) (26)
 - [🔖 Icons](#-icons) (28)
 - [🖼️ Illustrations](#️-illustrations) (17)

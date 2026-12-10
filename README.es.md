@@ -30,7 +30,7 @@ Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo c
 - [🤖 Skills de agentes para diseño](#-skills-de-agentes-para-diseño) (19)
 - [🧱 Componentes y bibliotecas de UI](#-componentes-y-bibliotecas-de-ui) (45)
 - [📄 Plantillas y kits de UI](#-plantillas-y-kits-de-ui) (16)
-- [🌈 Color](#-color) (24)
+- [🌈 Color](#-color) (25)
 - [✍️ Tipografía](#️-tipografía) (26)
 - [🔖 Iconos](#-iconos) (28)
 - [🖼️ Ilustraciones](#️-ilustraciones) (17)
@@ -282,6 +282,7 @@ Paletas, generadores y herramientas de contraste que mantienen el resultado acce
 - [hue.tools](https://hue.tools) - Utilidades de color para ajustar el tono y generar paletas durante las primeras fases de exploración visual (`Free`).
 - [MyColor.space](https://mycolor.space) - Generador de paletas que convierte un color en esquemas que puedes probar rápido en maquetas de interfaz (`Free`).
 - [Accessible Colors](https://accessible-colors.com) - Comprobador de paletas que contrasta combinaciones de color con las guías de accesibilidad antes de publicarlas (`Free`).
+- [Play Color by Number](https://playcolorbynumber.com/photo-to-color-by-number) - Cuantificador perceptual de color OKLab en el navegador y estudio vectorial SVG de colorear por números sin subir archivos ().
 
 ## ✍️ Tipografía
 
