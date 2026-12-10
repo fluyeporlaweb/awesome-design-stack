@@ -15,7 +15,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack es una lista curada y con enlaces comprobados de 427 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+awesome-design-stack es una lista curada y con enlaces comprobados de 428 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
 
 > Una colección curada de **recursos de diseño web** para quienes construyen: **inspiración de landings y páginas de precios**, onboarding y empty states, **sistemas de diseño**, **componentes React y Tailwind**, tipografía, iconos, motion y shaders, **diseño de email**, accesibilidad y **herramientas de diseño con IA**. Cada enlace está verificado y la lista se vuelve a comprobar cada semana, en inglés y en español.
 
@@ -30,7 +30,7 @@ Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo c
 - [🤖 Skills de agentes para diseño](#-skills-de-agentes-para-diseño) (19)
 - [🧱 Componentes y bibliotecas de UI](#-componentes-y-bibliotecas-de-ui) (45)
 - [📄 Plantillas y kits de UI](#-plantillas-y-kits-de-ui) (16)
-- [🌈 Color](#-color) (24)
+- [🌈 Color](#-color) (25)
 - [✍️ Tipografía](#️-tipografía) (26)
 - [🔖 Iconos](#-iconos) (28)
 - [🖼️ Ilustraciones](#️-ilustraciones) (17)
@@ -282,7 +282,7 @@ Paletas, generadores y herramientas de contraste que mantienen el resultado acce
 - [hue.tools](https://hue.tools) - Utilidades de color para ajustar el tono y generar paletas durante las primeras fases de exploración visual (`Free`).
 - [MyColor.space](https://mycolor.space) - Generador de paletas que convierte un color en esquemas que puedes probar rápido en maquetas de interfaz (`Free`).
 - [Accessible Colors](https://accessible-colors.com) - Comprobador de paletas que contrasta combinaciones de color con las guías de accesibilidad antes de publicarlas (`Free`).
-
+- [500Toolbox Color Palette](https://www.500toolbox.com/tools/image/color-palette) - Extrae una paleta de colores con códigos HEX y RGB de cualquier foto, procesada en tu navegador (`Free`).
 ## ✍️ Tipografía
 
 Dónde encontrar fuentes, cómo emparejarlas y cómo escalarlas.
