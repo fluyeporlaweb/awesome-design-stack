@@ -34,7 +34,7 @@ Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo c
 - [✍️ Tipografía](#️-tipografía) (26)
 - [🔖 Iconos](#-iconos) (28)
 - [🖼️ Ilustraciones](#️-ilustraciones) (17)
-- [📸 Fotos, vídeo y 3D](#-fotos-vídeo-y-3d) (20)
+- [📸 Fotos, vídeo y 3D](#-fotos-vídeo-y-3d) (21)
 - [🎞️ Animación y movimiento](#️-animación-y-movimiento) (21)
 - [🧪 Generadores de CSS y fondos](#-generadores-de-css-y-fondos) (28)
 - [✏️ Herramientas de diseño y prototipado](#️-herramientas-de-diseño-y-prototipado) (17)
@@ -388,6 +388,7 @@ Fotos, vídeos y assets 3D gratis, casi todo CC0, para páginas de verdad.
 - [Poly Pizza](https://poly.pizza) - Miles de modelos 3D low-poly gratis, con supervivientes de Google Poly.
 - [Quaternius](https://quaternius.com) - Packs de assets 3D estilizados y gratis, de ciudades low-poly a personajes animados.
 - [Poly Haven](https://polyhaven.com) - HDRI, texturas y modelos 3D en CC0, gestionado por la comunidad.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - Más de 8.500 modelos 3D GLB gratuitos con licencia CC0, generador de modelos 3D con IA y servidor MCP remoto (`https://mint.gg/3d-mcp-server`).
 - [Sketchfab](https://sketchfab.com) - El sitio para publicar y encontrar modelos 3D, con miles descargables.
 - [Pexels](https://www.pexels.com) - Biblioteca de fotos y vídeos de stock con búsqueda por tema, usada para ilustrar páginas y prototipos con rapidez (`Free`).
 - [Pixabay](https://pixabay.com) - Biblioteca de recursos con fotos, vectores y vídeo, útil para encontrar imágenes para maquetas y contenidos (`Free`).

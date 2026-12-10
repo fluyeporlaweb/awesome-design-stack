@@ -35,7 +35,7 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 - [✍️ Typography](#️-typography) (26)
 - [🔖 Icons](#-icons) (28)
 - [🖼️ Illustrations](#️-illustrations) (17)
-- [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (20)
+- [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (21)
 - [🎞️ Animation and motion](#️-animation-and-motion) (21)
 - [🧪 CSS generators and backgrounds](#-css-generators-and-backgrounds) (28)
 - [✏️ Prototyping and design tools](#️-prototyping-and-design-tools) (17)
@@ -389,6 +389,7 @@ Free photos, videos and 3D assets, mostly CC0, for real pages.
 - [Poly Pizza](https://poly.pizza) - Thousands of free low-poly 3D models, including Google Poly survivors.
 - [Quaternius](https://quaternius.com) - Free stylized 3D asset packs, from low-poly cities to animated characters.
 - [Poly Haven](https://polyhaven.com) - CC0 HDRIs, textures and 3D models, community run.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - 8,500+ free CC0 downloadable GLB 3D models plus a free AI 3D model generator and remote 3D MCP server (`https://mint.gg/3d-mcp-server`).
 - [Sketchfab](https://sketchfab.com) - The place to publish and find 3D models, with thousands downloadable.
 - [Pexels](https://www.pexels.com) - Stock photo and video library with searchable subjects, used to illustrate pages and prototypes quickly (`Free`).
 - [Pixabay](https://pixabay.com) - Stock media library with photos, vectors and video, useful for finding visuals for mockups and content (`Free`).
