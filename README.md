@@ -16,7 +16,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack is a curated, link-checked list of 427 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
+awesome-design-stack is a curated, link-checked list of 428 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 > A curated collection of **web design resources** for people who ship: **landing page and pricing inspiration**, onboarding and empty states, **design systems**, **React and Tailwind components**, typography, icons, motion and shaders, **email design**, accessibility and **AI design tools**. Every link is verified, and the whole list is re-checked weekly, in English and Spanish.
 
@@ -31,7 +31,7 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 - [🤖 Agent skills for design](#-agent-skills-for-design) (19)
 - [🧱 UI components and libraries](#-ui-components-and-libraries) (45)
 - [📄 Templates and UI kits](#-templates-and-ui-kits) (16)
-- [🌈 Color](#-color) (24)
+- [🌈 Color](#-color) (25)
 - [✍️ Typography](#️-typography) (26)
 - [🔖 Icons](#-icons) (28)
 - [🖼️ Illustrations](#️-illustrations) (17)
@@ -283,7 +283,7 @@ Palettes, generators and contrast tools that keep the result accessible.
 - [hue.tools](https://hue.tools) - Small color utilities for adjusting hue and generating palettes during early design exploration (`Free`).
 - [MyColor.space](https://mycolor.space) - Palette generator that turns one color into schemes you can test quickly in interface mockups (`Free`).
 - [Accessible Colors](https://accessible-colors.com) - Palette checker that tests color combinations against contrast guidelines before you ship them (`Free`).
-
+- [500Toolbox Color Palette](https://www.500toolbox.com/tools/image/color-palette) - Extract a colour palette with HEX and RGB codes from any photo, processed in your browser (`Free`).
 ## ✍️ Typography
 
 Where to find fonts, how to pair them and how to scale them.
