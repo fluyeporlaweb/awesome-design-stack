@@ -282,7 +282,7 @@ Paletas, generadores y herramientas de contraste que mantienen el resultado acce
 - [hue.tools](https://hue.tools) - Utilidades de color para ajustar el tono y generar paletas durante las primeras fases de exploración visual (`Free`).
 - [MyColor.space](https://mycolor.space) - Generador de paletas que convierte un color en esquemas que puedes probar rápido en maquetas de interfaz (`Free`).
 - [Accessible Colors](https://accessible-colors.com) - Comprobador de paletas que contrasta combinaciones de color con las guías de accesibilidad antes de publicarlas (`Free`).
-- [Play Color by Number](https://playcolorbynumber.com/photo-to-color-by-number) - Cuantificador perceptual de color OKLab en el navegador y estudio vectorial SVG de colorear por números sin subir archivos ().
+- [Play Color by Number](https://playcolorbynumber.com/photo-to-color-by-number) - Cuantificador perceptual de color OKLab en el navegador y estudio vectorial SVG de colorear por números sin subir archivos (`Free`).
 
 ## ✍️ Tipografía
 
