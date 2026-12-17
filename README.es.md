@@ -15,7 +15,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack es una lista curada y con enlaces comprobados de 427 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+awesome-design-stack es una lista curada y con enlaces comprobados de 428 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
 
 > Una colección curada de **recursos de diseño web** para quienes construyen: **inspiración de landings y páginas de precios**, onboarding y empty states, **sistemas de diseño**, **componentes React y Tailwind**, tipografía, iconos, motion y shaders, **diseño de email**, accesibilidad y **herramientas de diseño con IA**. Cada enlace está verificado y la lista se vuelve a comprobar cada semana, en inglés y en español.
 
@@ -40,7 +40,7 @@ Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo c
 - [✏️ Herramientas de diseño y prototipado](#️-herramientas-de-diseño-y-prototipado) (17)
 - [🪄 Herramientas de diseño con IA](#-herramientas-de-diseño-con-ia) (17)
 - [📧 Diseño de email y herramientas](#-diseño-de-email-y-herramientas) (6)
-- [📚 Aprendizaje, UX y accesibilidad](#-aprendizaje-ux-y-accesibilidad) (33)
+- [📚 Aprendizaje, UX y accesibilidad](#-aprendizaje-ux-y-accesibilidad) (34)
 - [🧰 Utilidades](#-utilidades) (20)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Visto en nuestros vídeos](#visto-en-nuestros-vídeos)
@@ -545,6 +545,7 @@ La lectura que cambia el aspecto y el comportamiento de tus interfaces.
 - [WCAG Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/) - Referencia rápida de los criterios WCAG con técnicas y errores, útil para auditorías y formación de equipos (`Free`).
 - [Accessibility Insights](https://accessibilityinsights.io) - Conjunto de herramientas que guía paso a paso las comprobaciones de accesibilidad en apps web y de Windows (`Open Source`).
 - [APCA Contrast Calculator](https://apcacontrast.com) - Calculadora de contraste basada en APCA que ayuda a revisar la legibilidad del texto más allá de umbrales simples (`Free`).
+- [SpokesX Caption & SRT/VTT Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Comprobador en el navegador de subtítulos HTML5 WebVTT y SRT que revisa longitud de línea, velocidad de lectura y zonas seguras del reproductor (`Free`).
 
 ## 🧰 Utilidades
 
