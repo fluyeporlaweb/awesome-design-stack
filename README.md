@@ -16,7 +16,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack is a curated, link-checked list of 427 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
+awesome-design-stack is a curated, link-checked list of 428 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 > A curated collection of **web design resources** for people who ship: **landing page and pricing inspiration**, onboarding and empty states, **design systems**, **React and Tailwind components**, typography, icons, motion and shaders, **email design**, accessibility and **AI design tools**. Every link is verified, and the whole list is re-checked weekly, in English and Spanish.
 
@@ -41,7 +41,7 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 - [✏️ Prototyping and design tools](#️-prototyping-and-design-tools) (17)
 - [🪄 AI design tools](#-ai-design-tools) (17)
 - [📧 Email design and tooling](#-email-design-and-tooling) (6)
-- [📚 Learning, UX and accessibility](#-learning-ux-and-accessibility) (33)
+- [📚 Learning, UX and accessibility](#-learning-ux-and-accessibility) (34)
 - [🧰 Utilities](#-utilities) (20)
 - [FAQ](#faq)
 - [Seen in our videos](#seen-in-our-videos)
@@ -546,6 +546,7 @@ The reading that changes how your interfaces look and behave.
 - [WCAG Quick Reference](https://www.w3.org/WAI/WCAG22/quickref/) - Quick reference to WCAG criteria with techniques and failures, useful for audit work and team training (`Free`).
 - [Accessibility Insights](https://accessibilityinsights.io) - Set of tools that walks through accessibility checks for web and Windows apps step by step (`Open Source`).
 - [APCA Contrast Calculator](https://apcacontrast.com) - Contrast calculator based on APCA that helps check text legibility beyond simple ratio thresholds (`Free`).
+- [SpokesX Caption & SRT/VTT Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Client-side HTML5 WebVTT and SRT subtitle checker that audits mobile line length, reading speed and player safe zones (`Free`).
 
 ## 🧰 Utilities
 
