@@ -15,7 +15,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack es una lista curada y con enlaces comprobados de 427 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+awesome-design-stack es una lista curada y con enlaces comprobados de 430 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
 
 > Una colección curada de **recursos de diseño web** para quienes construyen: **inspiración de landings y páginas de precios**, onboarding y empty states, **sistemas de diseño**, **componentes React y Tailwind**, tipografía, iconos, motion y shaders, **diseño de email**, accesibilidad y **herramientas de diseño con IA**. Cada enlace está verificado y la lista se vuelve a comprobar cada semana, en inglés y en español.
 
@@ -23,7 +23,7 @@ Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo c
 
 ## Contenido
 
-- [🎨 Galerías de inspiración](#-galerías-de-inspiración) (34)
+- [🎨 Galerías de inspiración](#-galerías-de-inspiración) (35)
 - [🖥️ Galerías por tipo de pantalla](#️-galerías-por-tipo-de-pantalla) (13)
 - [🧭 Bibliotecas de patrones de UI](#-bibliotecas-de-patrones-de-ui) (15)
 - [🧩 Sistemas de diseño y guías](#-sistemas-de-diseño-y-guías) (28)
@@ -34,11 +34,11 @@ Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo c
 - [✍️ Tipografía](#️-tipografía) (26)
 - [🔖 Iconos](#-iconos) (28)
 - [🖼️ Ilustraciones](#️-ilustraciones) (17)
-- [📸 Fotos, vídeo y 3D](#-fotos-vídeo-y-3d) (20)
+- [📸 Fotos, vídeo y 3D](#-fotos-vídeo-y-3d) (21)
 - [🎞️ Animación y movimiento](#️-animación-y-movimiento) (21)
 - [🧪 Generadores de CSS y fondos](#-generadores-de-css-y-fondos) (28)
 - [✏️ Herramientas de diseño y prototipado](#️-herramientas-de-diseño-y-prototipado) (17)
-- [🪄 Herramientas de diseño con IA](#-herramientas-de-diseño-con-ia) (17)
+- [🪄 Herramientas de diseño con IA](#-herramientas-de-diseño-con-ia) (18)
 - [📧 Diseño de email y herramientas](#-diseño-de-email-y-herramientas) (6)
 - [📚 Aprendizaje, UX y accesibilidad](#-aprendizaje-ux-y-accesibilidad) (33)
 - [🧰 Utilidades](#-utilidades) (20)
@@ -87,6 +87,7 @@ Webs reales de las que robar estructura (nunca píxeles: siempre patrones).
 - [Scrnshts](https://www.scrnshts.club) - Galería de capturas de webs que permite revisar rápido maquetaciones, colores y tipografías de muchos sitios (`Free`).
 - [Maxibestof](https://maxibestof.one) - Sitio de referencias que recopila landing pages e interfaces, con vistas rápidas para investigar visualmente (`Free`).
 - [Landings.dev](https://landings.dev) - Ejemplos de landing pages agrupados por patrón, útiles para revisar estructura y llamadas a la acción antes de diseñar (`Free`).
+- [Refto](https://refto.one/explore) - Galería curada de inspiración web con landings, webs SaaS, secciones y una colección propia de ejemplos de DESIGN.md (`Free`).
 
 ## 🖥️ Galerías por tipo de pantalla
 
@@ -393,6 +394,7 @@ Fotos, vídeos y assets 3D gratis, casi todo CC0, para páginas de verdad.
 - [Pixabay](https://pixabay.com) - Biblioteca de recursos con fotos, vectores y vídeo, útil para encontrar imágenes para maquetas y contenidos (`Free`).
 - [Nappy](https://www.nappy.co) - Fototeca centrada en personas reales y escenas cotidianas, útil para contar historias visuales inclusivas (`Free`).
 - [FoodiesFeed](https://www.foodiesfeed.com) - Fototeca de comida organizada por ingrediente y plato, útil para cartas, páginas de recetas y maquetas (`Free`).
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - Biblioteca de más de 9.000 modelos 3D GLB con licencia CC0 que se descargan sin registro, con servidor MCP para agentes de código (`Free`).
 
 ## 🎞️ Animación y movimiento
 
@@ -496,6 +498,7 @@ Genera interfaces, wireframes y arte de marca, y luego remátalo a mano.
 - [UX Pilot](https://www.uxpilot.ai) - Asistente de IA para wireframes y conceptos de interfaz que ayuda a explorar pantallas al inicio del proceso de diseño (`Freemium`).
 - [Visily](https://www.visily.ai) - Herramienta de wireframes con plantillas y asistencia de IA para dibujar pantallas de producto sin formación en diseño (`Freemium`).
 - [Locofy](https://www.locofy.ai) - Convertidor que transforma diseños de Figma en componentes React o HTML para agilizar la implementación front-end (`Freemium`).
+- [Kite](https://kite.new) - Lienzo de diseño colaborativo donde los agentes de IA dibujan frames, textos y componentes editables vía MCP, en el mismo archivo que edita tu equipo (`Freemium`).
 
 ## 📧 Diseño de email y herramientas
 

@@ -16,7 +16,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack is a curated, link-checked list of 427 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
+awesome-design-stack is a curated, link-checked list of 430 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 > A curated collection of **web design resources** for people who ship: **landing page and pricing inspiration**, onboarding and empty states, **design systems**, **React and Tailwind components**, typography, icons, motion and shaders, **email design**, accessibility and **AI design tools**. Every link is verified, and the whole list is re-checked weekly, in English and Spanish.
 
@@ -24,7 +24,7 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 
 ## Contents
 
-- [🎨 Inspiration galleries](#-inspiration-galleries) (34)
+- [🎨 Inspiration galleries](#-inspiration-galleries) (35)
 - [🖥️ Galleries by screen type](#️-galleries-by-screen-type) (13)
 - [🧭 UI pattern libraries](#-ui-pattern-libraries) (15)
 - [🧩 Design systems and guidelines](#-design-systems-and-guidelines) (28)
@@ -35,11 +35,11 @@ The big design lists went stale years ago, while the work moved on: you pick a d
 - [✍️ Typography](#️-typography) (26)
 - [🔖 Icons](#-icons) (28)
 - [🖼️ Illustrations](#️-illustrations) (17)
-- [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (20)
+- [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (21)
 - [🎞️ Animation and motion](#️-animation-and-motion) (21)
 - [🧪 CSS generators and backgrounds](#-css-generators-and-backgrounds) (28)
 - [✏️ Prototyping and design tools](#️-prototyping-and-design-tools) (17)
-- [🪄 AI design tools](#-ai-design-tools) (17)
+- [🪄 AI design tools](#-ai-design-tools) (18)
 - [📧 Email design and tooling](#-email-design-and-tooling) (6)
 - [📚 Learning, UX and accessibility](#-learning-ux-and-accessibility) (33)
 - [🧰 Utilities](#-utilities) (20)
@@ -88,6 +88,7 @@ Real websites to steal structure from (never pixels, always patterns).
 - [Scrnshts](https://www.scrnshts.club) - Gallery of website screenshots that makes it quick to scan layouts, colors and typography across many sites (`Free`).
 - [Maxibestof](https://maxibestof.one) - Reference site collecting landing pages and interfaces, with quick previews for visual research (`Free`).
 - [Landings.dev](https://landings.dev) - Landing page examples grouped by pattern, useful for checking structure and calls to action before designing (`Free`).
+- [Refto](https://refto.one/explore) - Curated web design inspiration gallery with landing pages, SaaS sites, sections and a dedicated DESIGN.md examples collection (`Free`).
 
 ## 🖥️ Galleries by screen type
 
@@ -394,6 +395,7 @@ Free photos, videos and 3D assets, mostly CC0, for real pages.
 - [Pixabay](https://pixabay.com) - Stock media library with photos, vectors and video, useful for finding visuals for mockups and content (`Free`).
 - [Nappy](https://www.nappy.co) - Photo library focused on authentic people and everyday scenes, useful for inclusive visual storytelling (`Free`).
 - [FoodiesFeed](https://www.foodiesfeed.com) - Food photo library organized by ingredient and dish, useful for menus, recipe pages and mockups (`Free`).
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) - Library of 9,000+ CC0 GLB 3D models you can download without signing up, plus an MCP server for coding agents (`Free`).
 
 ## 🎞️ Animation and motion
 
@@ -497,6 +499,7 @@ Generate interfaces, wireframes and brand art, then fix them by hand.
 - [UX Pilot](https://www.uxpilot.ai) - AI assistant for wireframes and UI concepts that helps explore screens early in the design process (`Freemium`).
 - [Visily](https://www.visily.ai) - Wireframing tool with templates and AI assistance for sketching product screens without design training (`Freemium`).
 - [Locofy](https://www.locofy.ai) - Converter that turns Figma designs into React or HTML components to speed up front-end implementation (`Freemium`).
+- [Kite](https://kite.new) - Collaborative design canvas where AI agents draw editable frames, text and components through MCP, in the same file your team edits (`Freemium`).
 
 ## 📧 Email design and tooling
 
