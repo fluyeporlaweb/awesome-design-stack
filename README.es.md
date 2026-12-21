@@ -49,7 +49,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [📸 Fotos, vídeo y 3D](#-fotos-vídeo-y-3d) (21)
 - [🎞️ Animación y movimiento](#️-animación-y-movimiento) (21)
 - [🧪 Generadores de CSS y fondos](#-generadores-de-css-y-fondos) (28)
-- [✏️ Herramientas de diseño y prototipado](#️-herramientas-de-diseño-y-prototipado) (17)
+- [✏️ Herramientas de diseño y prototipado](#️-herramientas-de-diseño-y-prototipado) (18)
 - [🪄 Herramientas de diseño con IA](#-herramientas-de-diseño-con-ia) (18)
 - [📧 Diseño de email y herramientas](#-diseño-de-email-y-herramientas) (6)
 - [📚 Aprendizaje, UX y accesibilidad](#-aprendizaje-ux-y-accesibilidad) (33)
@@ -488,6 +488,7 @@ De wireframes rápidos a herramientas de diseño completas, incluidas las gratis
 - [Lunacy](https://icons8.com/lunacy) - Editor de diseño que abre archivos Sketch y funciona sin conexión, útil para trabajar de interfaz en escritorio (`Freemium`).
 - [diagrams.net](https://www.diagrams.net) - Editor de diagramas para flujogramas y wireframes que funciona en el navegador o en escritorio (`Open Source`).
 - [Miro](https://miro.com) - Pizarra colaborativa para talleres, mapas y wireframes, usada por equipos de producto distribuidos (`Freemium`).
+- [Can](https://can.zeeland.studio) - Lienzo infinito local-first para notas, imágenes, mapas mentales y diagramas de flujo en Web y macOS, con servidor MCP y SDK de React (`Free`).
 
 ## 🪄 Herramientas de diseño con IA
 

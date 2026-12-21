@@ -50,7 +50,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (21)
 - [🎞️ Animation and motion](#️-animation-and-motion) (21)
 - [🧪 CSS generators and backgrounds](#-css-generators-and-backgrounds) (28)
-- [✏️ Prototyping and design tools](#️-prototyping-and-design-tools) (17)
+- [✏️ Prototyping and design tools](#️-prototyping-and-design-tools) (18)
 - [🪄 AI design tools](#-ai-design-tools) (18)
 - [📧 Email design and tooling](#-email-design-and-tooling) (6)
 - [📚 Learning, UX and accessibility](#-learning-ux-and-accessibility) (33)
@@ -489,6 +489,7 @@ From quick wireframes to full design tools, including the free ones.
 - [Lunacy](https://icons8.com/lunacy) - Design editor that opens Sketch files and works offline, useful for UI work on desktop (`Freemium`).
 - [diagrams.net](https://www.diagrams.net) - Diagram editor for flowcharts and wireframes that runs in the browser or on desktop (`Open Source`).
 - [Miro](https://miro.com) - Collaborative whiteboard for workshops, mappings and wireframes, used by distributed product teams (`Freemium`).
+- [Can](https://can.zeeland.studio) - Local-first infinite canvas for notes, images, mind maps and flowcharts on Web and macOS, with an MCP server and React SDK (`Free`).
 
 ## 🪄 AI design tools
 
