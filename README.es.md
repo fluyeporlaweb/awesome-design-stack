@@ -15,7 +15,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack es una lista curada y con enlaces comprobados de 430 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+awesome-design-stack es una lista curada y con enlaces comprobados de 431 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
 
 > Una colección curada de **recursos de diseño web** para quienes construyen: **inspiración de landings y páginas de precios**, onboarding y empty states, **sistemas de diseño**, **componentes React y Tailwind**, tipografía, iconos, motion y shaders, **diseño de email**, accesibilidad y **herramientas de diseño con IA**. Cada enlace está verificado y la lista se vuelve a comprobar cada semana, en inglés y en español.
 
@@ -50,7 +50,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [🎞️ Animación y movimiento](#️-animación-y-movimiento) (21)
 - [🧪 Generadores de CSS y fondos](#-generadores-de-css-y-fondos) (28)
 - [✏️ Herramientas de diseño y prototipado](#️-herramientas-de-diseño-y-prototipado) (17)
-- [🪄 Herramientas de diseño con IA](#-herramientas-de-diseño-con-ia) (18)
+- [🪄 Herramientas de diseño con IA](#-herramientas-de-diseño-con-ia) (19)
 - [📧 Diseño de email y herramientas](#-diseño-de-email-y-herramientas) (6)
 - [📚 Aprendizaje, UX y accesibilidad](#-aprendizaje-ux-y-accesibilidad) (33)
 - [🧰 Utilidades](#-utilidades) (20)
@@ -499,6 +499,7 @@ Genera interfaces, wireframes y arte de marca, y luego remátalo a mano.
 - [Uizard](https://uizard.io) - De boceto o prompt a maquetas, pensado para no diseñadores.
 - [Recraft](https://www.recraft.ai) - Genera y edita arte vectorial e iconos coherentes con tu marca.
 - [Krea](https://www.krea.ai) - Genera y mejora imágenes y vídeo en tiempo real, con entrenamiento de estilo.
+- [Seele AI](https://www.seeles.ai/3d-generator) - Genera un objeto 3D a partir de un boceto y ajusta el número de polígonos para una escena web (`Freemium`).
 - [Ideogram](https://ideogram.ai) - El modelo de imágenes que escribe texto dentro de la imagen sin inventar palabras.
 - [Kittl](https://www.kittl.com) - Diseña logos, merch y imprenta con IA integrada en un editor de verdad.
 - [Midjourney](https://www.midjourney.com) - Herramienta de generación de imágenes para explorar conceptos visuales y moodboards a partir de frases cortas (`Freemium`).
