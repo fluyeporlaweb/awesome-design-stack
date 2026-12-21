@@ -616,14 +616,18 @@ We review unusual websites, GitHub repos and web apps in short videos. The write
 
 ## Sponsors
 
-This list is free and open source. Brands that want to appear here or collaborate with us can write to [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) or visit [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones).
+This list is free and open source (CC0).
 
-**[Your brand here](https://fluyeporlaweb.com/?src=github#colaboraciones)**
+- **[Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github)**: paid packs of agent skills, design systems and templates built on top of this list.
+- **[Sponsor a slot](https://fluyeporlaweb.com/sponsor/?src=github)**: self-serve and fully async, with public pricing. No calls.
+- **[Telegram community](https://t.me/fluyeporlaweb)**: +1.900 members, daily reviews of tools, repos and websites.
 
 ## More from fluyeporlaweb
 
 - [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) — curated directory of open-source tools for AI agents.
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) — open-source B2B lead pipeline. Dry-run by default. Never sends email.
+- [seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) — evidence-based SEO and AEO skills for AI coding agents.
+- [gh500index](https://github.com/fluyeporlaweb/gh500index) — the 500 most starred GitHub repositories, ranked daily.
 - [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) — curated useful free websites that run in the browser (in Spanish).
 - [GitHub repos reviewed by Fluye](https://fluyeporlaweb.com/repos/?src=github) — repositories reviewed by Fluye.
 - Website: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)

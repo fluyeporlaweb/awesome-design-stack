@@ -6,7 +6,9 @@ Maintained by fluyeporlaweb: open-source marketing, AEO and organic distribution
 
 Repository: https://github.com/fluyeporlaweb/awesome-design-stack
 License: CC0 (https://github.com/fluyeporlaweb/awesome-design-stack/blob/main/LICENSE)
-Collaborations: https://fluyeporlaweb.com/?src=github#colaboraciones
+Fluye Agent Kit Pro (paid agent kits): https://fluyeporlaweb.com/kits/?src=github
+Sponsorship (self-serve, async, public pricing): https://fluyeporlaweb.com/sponsor/?src=github
+Telegram community (+1.900 members): https://t.me/fluyeporlaweb
 Email: fluyeporlaweb@gmail.com
 
 ## Agent skill, template, and examples
