@@ -22,6 +22,18 @@ awesome-design-stack is a curated, link-checked list of 430 web design resources
 
 The big design lists went stale years ago, while the work moved on: you pick a design system, drop a `DESIGN.md` into your repo so your coding agent designs like a senior, and grab components instead of reinventing them. One list for the whole stack, maintained by [fluyeporlaweb](https://fluyeporlaweb.com?src=github) (Fluye Labs).
 
+## Use with coding agents
+
+Install the `design-audit` skill directly into Claude Code, Cursor, OpenCode, Codex, or Hermes:
+
+```bash
+npx skills add fluyeporlaweb/awesome-design-stack
+```
+
+- **Installable skill:** [`skills/design-audit/SKILL.md`](skills/design-audit/SKILL.md) — audits a page against 10 AI-design signals (4+ = reads as AI-made), pulls 3 real references from `llms.txt`, locks a `DESIGN.md`, refactors without touching logic, and re-audits before/after.
+- **Drop-in template:** [`DESIGN.md`](DESIGN.md) — copy into your repo root so your coding agent follows a real design contract instead of generic defaults.
+- **Worked example:** [`examples/before-after-saas-landing.md`](examples/before-after-saas-landing.md) (see [`examples/`](examples/)) — full before/after refactor from 10/10 AI signals down to 0/10.
+
 ## Contents
 
 - [🎨 Inspiration galleries](#-inspiration-galleries) (35)

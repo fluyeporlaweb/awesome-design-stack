@@ -10,6 +10,9 @@ Guidance for coding agents working in this repository.
 
 - `README.md` — English list, canonical structure and Contents counts.
 - `README.es.md` — Spanish list; must mirror `README.md` in structure and counts.
+- `skills/design-audit/SKILL.md` — installable agent skill (`npx skills add fluyeporlaweb/awesome-design-stack`) with the 10 AI-design signals and 5-step workflow.
+- `DESIGN.md` — drop-in design contract template for coding agents.
+- `examples/` — worked before-and-after design audit examples.
 - `CONTRIBUTING.md` — inclusion criteria, entry format and contribution workflow.
 - `llms.txt` — machine-readable summary used by AI answer engines; category counts must match README.
 - `.github/workflows/link-check.yml` — lychee job that re-checks every link weekly (Monday cron) and on pushes to main that touch the READMEs or llms.txt.

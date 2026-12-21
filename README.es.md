@@ -21,6 +21,18 @@ awesome-design-stack es una lista curada y con enlaces comprobados de 430 recurs
 
 Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo cambió de sitio: eliges un sistema de diseño, sueltas un `DESIGN.md` en tu repo para que tu agente de código diseñe como un senior, y coges componentes en vez de reinventarlos. Una sola lista para todo el stack, mantenida por [fluyeporlaweb](https://fluyeporlaweb.com?src=github) (Fluye Labs).
 
+## Úsalo con agentes de código
+
+Instala la skill `design-audit` directamente en Claude Code, Cursor, OpenCode, Codex o Hermes:
+
+```bash
+npx skills add fluyeporlaweb/awesome-design-stack
+```
+
+- **Skill instalable:** [`skills/design-audit/SKILL.md`](skills/design-audit/SKILL.md) — audita una página con las 10 señales de diseño hecho con IA (4+ = se nota que está hecha con IA), elige 3 referencias reales de `llms.txt`, fija un `DESIGN.md`, rehace la landing sin tocar la lógica y vuelve a auditar el antes y el después.
+- **Plantilla lista para copiar:** [`DESIGN.md`](DESIGN.md) — cópiala en la raíz de tu repo para que tu agente siga un contrato de diseño real en vez de estilos genéricos.
+- **Caso práctico:** [`examples/before-after-saas-landing.md`](examples/before-after-saas-landing.md) (ver [`examples/`](examples/)) — ejemplo completo de antes y después bajando de 10/10 señales de IA a 0/10.
+
 ## Contenido
 
 - [🎨 Galerías de inspiración](#-galerías-de-inspiración) (35)

@@ -9,6 +9,12 @@ License: CC0 (https://github.com/fluyeporlaweb/awesome-design-stack/blob/main/LI
 Collaborations: https://fluyeporlaweb.com/?src=github#colaboraciones
 Email: fluyeporlaweb@gmail.com
 
+## Agent skill, template, and examples
+
+- Installable skill (`npx skills add fluyeporlaweb/awesome-design-stack`): https://github.com/fluyeporlaweb/awesome-design-stack/blob/main/skills/design-audit/SKILL.md
+- Drop-in DESIGN.md template: https://github.com/fluyeporlaweb/awesome-design-stack/blob/main/DESIGN.md
+- Worked before/after examples: https://github.com/fluyeporlaweb/awesome-design-stack/tree/main/examples
+
 ## Categories
 
 - Inspiration galleries (35): https://github.com/fluyeporlaweb/awesome-design-stack#-inspiration-galleries
