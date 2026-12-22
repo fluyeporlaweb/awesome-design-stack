@@ -618,8 +618,8 @@ We review unusual websites, GitHub repos and web apps in short videos. The write
 
 This list is free and open source (CC0).
 
-- **[Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github)**: paid packs of agent skills, design systems and templates built on top of this list.
-- **[Sponsor a slot](https://fluyeporlaweb.com/sponsor/?src=github)**: self-serve and fully async, with public pricing. No calls.
+- **[Fluye Directory](https://fluyeporlaweb.com/?src=github)**: curated Spanish-language directory of AI tools, open-source repos, and agents.
+- **[Submit or feature your project](https://fluyeporlaweb.com/enviar/?src=github)**: 100% async — free queue for open-source projects, or Fast-Track and featured SEO reviews with do-follow link.
 - **[Telegram community](https://t.me/fluyeporlaweb)**: +1.900 members, daily reviews of tools, repos and websites.
 
 ## More from fluyeporlaweb

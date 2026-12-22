@@ -617,8 +617,8 @@ Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Lo
 
 Esta lista es gratuita y de código abierto (CC0).
 
-- **[Fluye Agent Kit Pro](https://fluyeporlaweb.com/kits/?src=github)**: packs de pago con skills para agentes, sistemas de diseño y plantillas construidos sobre esta lista.
-- **[Patrocina un hueco](https://fluyeporlaweb.com/sponsor/?src=github)**: self-serve y 100 % asíncrono, con precios públicos. Sin llamadas.
+- **[Directorio Fluye](https://fluyeporlaweb.com/?src=github)**: directorio curado en español de herramientas IA, repos open source y agentes.
+- **[Envía o destaca tu proyecto](https://fluyeporlaweb.com/enviar/?src=github)**: 100 % asíncrono — cola gratuita para proyectos open source, o Fast-Track y review SEO destacada con enlace do-follow.
 - **[Comunidad en Telegram](https://t.me/fluyeporlaweb)**: +1.900 miembros, reviews diarias de herramientas, repos y webs.
 
 ## Más de fluyeporlaweb
