@@ -16,7 +16,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack is a curated, link-checked list of 430 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
+awesome-design-stack is a curated, link-checked list of 431 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 > A curated collection of **web design resources** for people who ship: **landing page and pricing inspiration**, onboarding and empty states, **design systems**, **React and Tailwind components**, typography, icons, motion and shaders, **email design**, accessibility and **AI design tools**. Every link is verified, and the whole list is re-checked weekly, in English and Spanish.
 
@@ -51,7 +51,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [🎞️ Animation and motion](#️-animation-and-motion) (21)
 - [🧪 CSS generators and backgrounds](#-css-generators-and-backgrounds) (28)
 - [✏️ Prototyping and design tools](#️-prototyping-and-design-tools) (17)
-- [🪄 AI design tools](#-ai-design-tools) (18)
+- [🪄 AI design tools](#-ai-design-tools) (19)
 - [📧 Email design and tooling](#-email-design-and-tooling) (6)
 - [📚 Learning, UX and accessibility](#-learning-ux-and-accessibility) (33)
 - [🧰 Utilities](#-utilities) (20)
@@ -500,6 +500,7 @@ Generate interfaces, wireframes and brand art, then fix them by hand.
 - [Uizard](https://uizard.io) - From sketch or prompt to mockups, made for non-designers.
 - [Recraft](https://www.recraft.ai) - Generate and edit brand-consistent vector art and icons.
 - [Krea](https://www.krea.ai) - Generate and enhance images and video in real time, with style training.
+- [Seele AI](https://www.seeles.ai/3d-generator) - Generate a 3D prop from a sketch and set a polygon budget for a web scene (`Freemium`).
 - [Ideogram](https://ideogram.ai) - The image model that renders text inside images without gibberish.
 - [Kittl](https://www.kittl.com) - Design logos, merch and print with AI built into a real editor.
 - [Midjourney](https://www.midjourney.com) - Image generation tool for exploring visual concepts and moodboards from short text prompts (`Freemium`).
