@@ -620,6 +620,7 @@ This list is free and open source (CC0).
 
 - **[Fluye Directory](https://fluyeporlaweb.com/?src=github)**: curated Spanish-language directory of AI tools, open-source repos, and agents.
 - **[Submit or feature your project](https://fluyeporlaweb.com/enviar/?src=github)**: 100% async — free queue for open-source projects, or Fast-Track and featured SEO reviews with do-follow link.
+- **Related resources on [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github):** [AI tools directory](https://fluyeporlaweb.com/herramientas/?src=github) and [curated websites](https://fluyeporlaweb.com/webs/?src=github), reviewed one by one.
 - **[Telegram community](https://t.me/fluyeporlaweb)**: +1.900 members, daily reviews of tools, repos and websites.
 
 ## More from fluyeporlaweb

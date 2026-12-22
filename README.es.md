@@ -619,6 +619,7 @@ Esta lista es gratuita y de código abierto (CC0).
 
 - **[Directorio Fluye](https://fluyeporlaweb.com/?src=github)**: directorio curado en español de herramientas IA, repos open source y agentes.
 - **[Envía o destaca tu proyecto](https://fluyeporlaweb.com/enviar/?src=github)**: 100 % asíncrono — cola gratuita para proyectos open source, o Fast-Track y review SEO destacada con enlace do-follow.
+- **Recursos relacionados en [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github):** [directorio de herramientas IA](https://fluyeporlaweb.com/herramientas/?src=github) y [webs curadas](https://fluyeporlaweb.com/webs/?src=github), revisadas una a una.
 - **[Comunidad en Telegram](https://t.me/fluyeporlaweb)**: +1.900 miembros, reviews diarias de herramientas, repos y webs.
 
 ## Más de fluyeporlaweb
