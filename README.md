@@ -41,7 +41,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [🧭 UI pattern libraries](#-ui-pattern-libraries) (15)
 - [🧩 Design systems and guidelines](#-design-systems-and-guidelines) (28)
 - [🤖 Agent skills for design](#-agent-skills-for-design) (19)
-- [🧱 UI components and libraries](#-ui-components-and-libraries) (45)
+- [🧱 UI components and libraries](#-ui-components-and-libraries) (46)
 - [📄 Templates and UI kits](#-templates-and-ui-kits) (16)
 - [🌈 Color](#-color) (24)
 - [✍️ Typography](#️-typography) (26)
@@ -246,6 +246,7 @@ Grab components instead of reinventing them: headless primitives, styled sets, a
 - [Skeleton](https://skeleton.dev) - Svelte UI toolkit with components and theme variables for building interfaces quickly (`Open Source`).
 - [Fancy Components](https://www.fancycomponents.dev) - Animated React components you can drop into a project to add motion without building it from scratch (`Open Source`).
 - [Web Awesome](https://webawesome.com) - Open-source web component library that brings ready-made interface primitives to any framework (`Open Source`).
+- [Mova UI](https://mova-ui.com) - 220+ animated React components and View Transitions effects installed via CLI with an optional coding-agent skill (`Open Source`).
 
 ## 📄 Templates and UI kits
 
