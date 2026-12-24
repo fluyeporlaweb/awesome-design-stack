@@ -296,6 +296,7 @@ Palettes, generators and contrast tools that keep the result accessible.
 - [hue.tools](https://hue.tools) - Small color utilities for adjusting hue and generating palettes during early design exploration (`Free`).
 - [MyColor.space](https://mycolor.space) - Palette generator that turns one color into schemes you can test quickly in interface mockups (`Free`).
 - [Accessible Colors](https://accessible-colors.com) - Palette checker that tests color combinations against contrast guidelines before you ship them (`Free`).
+- [HexColor Shades Generator](https://z-ax.com/hexcolor/color-shades-generator/) - Turn one HEX code into 11 shades and tints (50 to 950, Tailwind style) with CSS, Tailwind, JSON and SVG export (`Free`).
 
 ## ✍️ Typography
 
