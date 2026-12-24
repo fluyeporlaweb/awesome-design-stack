@@ -295,6 +295,7 @@ Paletas, generadores y herramientas de contraste que mantienen el resultado acce
 - [hue.tools](https://hue.tools) - Utilidades de color para ajustar el tono y generar paletas durante las primeras fases de exploración visual (`Free`).
 - [MyColor.space](https://mycolor.space) - Generador de paletas que convierte un color en esquemas que puedes probar rápido en maquetas de interfaz (`Free`).
 - [Accessible Colors](https://accessible-colors.com) - Comprobador de paletas que contrasta combinaciones de color con las guías de accesibilidad antes de publicarlas (`Free`).
+- [HexColor Shades Generator](https://z-ax.com/hexcolor/color-shades-generator/) - Convierte un código HEX en 11 tonos y matices (de 50 a 950, estilo Tailwind) con exportación a CSS, Tailwind, JSON y SVG (`Free`).
 
 ## ✍️ Tipografía
 
