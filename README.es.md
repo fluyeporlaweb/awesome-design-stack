@@ -15,7 +15,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack es una lista curada y con enlaces comprobados de 430 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+awesome-design-stack es una lista curada y con enlaces comprobados de 431 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
 
 > Una colección curada de **recursos de diseño web** para quienes construyen: **inspiración de landings y páginas de precios**, onboarding y empty states, **sistemas de diseño**, **componentes React y Tailwind**, tipografía, iconos, motion y shaders, **diseño de email**, accesibilidad y **herramientas de diseño con IA**. Cada enlace está verificado y la lista se vuelve a comprobar cada semana, en inglés y en español.
 
@@ -44,7 +44,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [📄 Plantillas y kits de UI](#-plantillas-y-kits-de-ui) (16)
 - [🌈 Color](#-color) (24)
 - [✍️ Tipografía](#️-tipografía) (26)
-- [🔖 Iconos](#-iconos) (28)
+- [🔖 Iconos](#-iconos) (29)
 - [🖼️ Ilustraciones](#️-ilustraciones) (17)
 - [📸 Fotos, vídeo y 3D](#-fotos-vídeo-y-3d) (21)
 - [🎞️ Animación y movimiento](#️-animación-y-movimiento) (21)
@@ -359,6 +359,7 @@ Sets de iconos completos y consistentes, con paquetes para tu stack.
 - [React Icons](https://react-icons.github.io/react-icons/) - Paquete que reúne conjuntos de iconos populares como componentes React y facilita su importación y uso (`Open Source`).
 - [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) - Colección de iconos de Microsoft con pesos y estilos coherentes para interfaces de producto y documentación (`Open Source`).
 - [Hugeicons](https://hugeicons.com) - Biblioteca de iconos con varios estilos y tamaños para equipos que necesitan un vocabulario visual amplio (`Freemium`).
+- [jhuicon](https://icon.jhu.kr) - 10.000 iconos SVG gratuitos con licencia MIT en estilo lineal y relleno (20.000 archivos), con búsqueda en coreano e inglés, API pública y servidor MCP (`Open Source`).
 
 ## 🖼️ Ilustraciones
 
