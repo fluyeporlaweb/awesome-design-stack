@@ -22,6 +22,8 @@ awesome-design-stack is a curated, link-checked list of 430 web design resources
 
 The big design lists went stale years ago, while the work moved on: you pick a design system, drop a `DESIGN.md` into your repo so your coding agent designs like a senior, and grab components instead of reinventing them. One list for the whole stack, maintained by [fluyeporlaweb](https://fluyeporlaweb.com?src=github) (Fluye Labs).
 
+> **Sponsors:** support this project or get featured at [fluyeporlaweb.com/sponsor](https://fluyeporlaweb.com/sponsor/).
+
 ## Use with coding agents
 
 Install the `design-audit` skill directly into Claude Code, Cursor, OpenCode, Codex, or Hermes:

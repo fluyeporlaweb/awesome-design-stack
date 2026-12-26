@@ -21,6 +21,8 @@ awesome-design-stack es una lista curada y con enlaces comprobados de 430 recurs
 
 Las grandes listas de diseño llevan años sin mantenerse, mientras el trabajo cambió de sitio: eliges un sistema de diseño, sueltas un `DESIGN.md` en tu repo para que tu agente de código diseñe como un senior, y coges componentes en vez de reinventarlos. Una sola lista para todo el stack, mantenida por [fluyeporlaweb](https://fluyeporlaweb.com?src=github) (Fluye Labs).
 
+> **Sponsors:** apoya este proyecto o aparece destacado en [fluyeporlaweb.com/sponsor](https://fluyeporlaweb.com/sponsor/).
+
 ## Úsalo con agentes de código
 
 Instala la skill `design-audit` directamente en Claude Code, Cursor, OpenCode, Codex o Hermes:
