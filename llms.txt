@@ -1,6 +1,6 @@
 # Awesome Design Stack
 
-> 430 web design resources in 19 categories, in English and Spanish (CC0), with links re-checked weekly.
+> 431 web design resources in 19 categories, in English and Spanish (CC0), with links re-checked weekly.
 
 Maintained by fluyeporlaweb: open-source marketing, AEO and organic distribution for AI brands and tools. https://fluyeporlaweb.com · fluyeporlaweb@gmail.com
 
@@ -34,7 +34,7 @@ Email: fluyeporlaweb@gmail.com
 - Animation and motion (21): https://github.com/fluyeporlaweb/awesome-design-stack#️-animation-and-motion
 - CSS generators and backgrounds (28): https://github.com/fluyeporlaweb/awesome-design-stack#-css-generators-and-backgrounds
 - Prototyping and design tools (17): https://github.com/fluyeporlaweb/awesome-design-stack#️-prototyping-and-design-tools
-- AI design tools (18): https://github.com/fluyeporlaweb/awesome-design-stack#-ai-design-tools
+- AI design tools (19): https://github.com/fluyeporlaweb/awesome-design-stack#-ai-design-tools
 - Email design and tooling (6): https://github.com/fluyeporlaweb/awesome-design-stack#-email-design-and-tooling
 - Learning, UX and accessibility (33): https://github.com/fluyeporlaweb/awesome-design-stack#-learning-ux-and-accessibility
 - Utilities (20): https://github.com/fluyeporlaweb/awesome-design-stack#-utilities
