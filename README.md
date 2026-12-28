@@ -16,7 +16,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack is a curated, link-checked list of 430 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
+awesome-design-stack is a curated, link-checked list of 431 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 > A curated collection of **web design resources** for people who ship: **landing page and pricing inspiration**, onboarding and empty states, **design systems**, **React and Tailwind components**, typography, icons, motion and shaders, **email design**, accessibility and **AI design tools**. Every link is verified, and the whole list is re-checked weekly, in English and Spanish.
 
@@ -47,7 +47,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [📄 Templates and UI kits](#-templates-and-ui-kits) (16)
 - [🌈 Color](#-color) (24)
 - [✍️ Typography](#️-typography) (26)
-- [🔖 Icons](#-icons) (28)
+- [🔖 Icons](#-icons) (29)
 - [🖼️ Illustrations](#️-illustrations) (17)
 - [📸 Stock photos, video and 3D](#-stock-photos-video-and-3d) (21)
 - [🎞️ Animation and motion](#️-animation-and-motion) (21)
@@ -362,6 +362,7 @@ Complete, consistent icon sets with packages for your stack.
 - [React Icons](https://react-icons.github.io/react-icons/) - Package that gathers popular icon sets as React components, simplifying import and use in apps (`Open Source`).
 - [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) - Microsoft icon collection with consistent weights and styles for product interfaces and documentation (`Open Source`).
 - [Hugeicons](https://hugeicons.com) - Icon library with multiple styles and sizes for teams that need a wide visual vocabulary in products (`Freemium`).
+- [8vec](https://8vec.com) - Vector archive of 4,200+ brand logos and country flags in SVG, print-ready PDF, EPS, and transparent PNG with HEX/CMYK palettes (`Free`).
 
 ## 🖼️ Illustrations
 
