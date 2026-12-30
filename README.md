@@ -248,6 +248,7 @@ Grab components instead of reinventing them: headless primitives, styled sets, a
 - [Skeleton](https://skeleton.dev) - Svelte UI toolkit with components and theme variables for building interfaces quickly (`Open Source`).
 - [Fancy Components](https://www.fancycomponents.dev) - Animated React components you can drop into a project to add motion without building it from scratch (`Open Source`).
 - [Web Awesome](https://webawesome.com) - Open-source web component library that brings ready-made interface primitives to any framework (`Open Source`).
+-  [Penglet](https://github.com/goodgoodstudy786/penglet-ui) - 129 zero-dependency Web Components for AI apps ([Live demo](https://penglet.jpeng.work)) (`Open Source`).
 
 ## 📄 Templates and UI kits
 
