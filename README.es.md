@@ -15,7 +15,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack es una lista curada y con enlaces comprobados de 430 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+awesome-design-stack es una lista curada y con enlaces comprobados de 431 recursos de diseño web en 19 categorías: inspiración de landings y páginas de precios, sistemas de diseño, componentes de UI, tipografía, iconos, herramientas de diseño con IA y skills de agentes para diseño, en inglés y en español. La mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
 
 > Una colección curada de **recursos de diseño web** para quienes construyen: **inspiración de landings y páginas de precios**, onboarding y empty states, **sistemas de diseño**, **componentes React y Tailwind**, tipografía, iconos, motion y shaders, **diseño de email**, accesibilidad y **herramientas de diseño con IA**. Cada enlace está verificado y la lista se vuelve a comprobar cada semana, en inglés y en español.
 
@@ -42,7 +42,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [🧭 Bibliotecas de patrones de UI](#-bibliotecas-de-patrones-de-ui) (15)
 - [🧩 Sistemas de diseño y guías](#-sistemas-de-diseño-y-guías) (28)
 - [🤖 Skills de agentes para diseño](#-skills-de-agentes-para-diseño) (19)
-- [🧱 Componentes y bibliotecas de UI](#-componentes-y-bibliotecas-de-ui) (45)
+- [🧱 Componentes y bibliotecas de UI](#-componentes-y-bibliotecas-de-ui) (46)
 - [📄 Plantillas y kits de UI](#-plantillas-y-kits-de-ui) (16)
 - [🌈 Color](#-color) (24)
 - [✍️ Tipografía](#️-tipografía) (26)
@@ -247,6 +247,7 @@ Coge componentes ya hechos en vez de reinventarlos: primitivas headless, sets co
 - [Skeleton](https://skeleton.dev) - Kit de interfaz para Svelte con componentes y variables de tema para construir interfaces con rapidez (`Open Source`).
 - [Fancy Components](https://www.fancycomponents.dev) - Componentes animados de React que puedes incorporar a un proyecto para añadir movimiento sin empezar de cero (`Open Source`).
 - [Web Awesome](https://webawesome.com) - Biblioteca de componentes web de código abierto que aporta primitivas de interfaz listas para cualquier framework (`Open Source`).
+-  [Penglet](https://github.com/goodgoodstudy786/penglet-ui) - 129 Web Components sin dependencias para apps de IA ([Demo](https://penglet.jpeng.work)) (`Open Source`).
 
 ## 📄 Plantillas y kits de UI
 
