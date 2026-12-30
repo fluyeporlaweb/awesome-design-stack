@@ -16,7 +16,7 @@
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
 </p>
 
-awesome-design-stack is a curated, link-checked list of 430 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
+awesome-design-stack is a curated, link-checked list of 431 web design resources in 19 categories: landing page and pricing inspiration, design systems, UI components, typography, icons, AI design tools and agent skills for design, in English and Spanish. It is maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 > A curated collection of **web design resources** for people who ship: **landing page and pricing inspiration**, onboarding and empty states, **design systems**, **React and Tailwind components**, typography, icons, motion and shaders, **email design**, accessibility and **AI design tools**. Every link is verified, and the whole list is re-checked weekly, in English and Spanish.
 
@@ -43,7 +43,7 @@ npx skills add fluyeporlaweb/awesome-design-stack
 - [🧭 UI pattern libraries](#-ui-pattern-libraries) (15)
 - [🧩 Design systems and guidelines](#-design-systems-and-guidelines) (28)
 - [🤖 Agent skills for design](#-agent-skills-for-design) (19)
-- [🧱 UI components and libraries](#-ui-components-and-libraries) (45)
+- [🧱 UI components and libraries](#-ui-components-and-libraries) (46)
 - [📄 Templates and UI kits](#-templates-and-ui-kits) (16)
 - [🌈 Color](#-color) (24)
 - [✍️ Typography](#️-typography) (26)
@@ -248,6 +248,7 @@ Grab components instead of reinventing them: headless primitives, styled sets, a
 - [Skeleton](https://skeleton.dev) - Svelte UI toolkit with components and theme variables for building interfaces quickly (`Open Source`).
 - [Fancy Components](https://www.fancycomponents.dev) - Animated React components you can drop into a project to add motion without building it from scratch (`Open Source`).
 - [Web Awesome](https://webawesome.com) - Open-source web component library that brings ready-made interface primitives to any framework (`Open Source`).
+-  [Penglet](https://github.com/goodgoodstudy786/penglet-ui) - 129 zero-dependency Web Components for AI apps ([Live demo](https://penglet.jpeng.work)) (`Open Source`).
 
 ## 📄 Templates and UI kits
 
